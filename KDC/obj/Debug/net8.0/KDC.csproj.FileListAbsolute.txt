@@ -1,0 +1,14 @@
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\bin\Debug\net8.0\KDC.exe
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\bin\Debug\net8.0\KDC.deps.json
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\bin\Debug\net8.0\KDC.runtimeconfig.json
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\bin\Debug\net8.0\KDC.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\bin\Debug\net8.0\KDC.pdb
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.AssemblyInfoInputs.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.AssemblyInfo.cs
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.csproj.CoreCompileInputs.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\refint\KDC.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.pdb
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\KDC.genruntimeconfig.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\KDC\obj\Debug\net8.0\ref\KDC.dll

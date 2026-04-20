@@ -1,0 +1,14 @@
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\bin\Debug\net8.0\ServiceServer.exe
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\bin\Debug\net8.0\ServiceServer.deps.json
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\bin\Debug\net8.0\ServiceServer.runtimeconfig.json
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\bin\Debug\net8.0\ServiceServer.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\bin\Debug\net8.0\ServiceServer.pdb
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.AssemblyInfoInputs.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.AssemblyInfo.cs
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.csproj.CoreCompileInputs.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\refint\ServiceServer.dll
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.pdb
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ServiceServer.genruntimeconfig.cache
+D:\Ky 8\ATMNC\KerberosDemo\KerberosDemo\ServiceServer\obj\Debug\net8.0\ref\ServiceServer.dll
